@@ -1,71 +1,56 @@
-🔬 MIAMI Lab @ UMD
+# 🔬 MIAMI Lab @ UMD
 
-Accelerating materials discovery using predictive AI, generative modeling, and autonomous robotic platforms
-🔗 https://checp9.wixsite.com/checp2
- | 📧 checp@umd.edu
- | 🐦 [Lab Twitter/X if available]
+**Accelerating materials discovery and innovation via predictive/generative AI and autonomous robotic platforms**  
+🔗 https://checp9.wixsite.com/checp2 | 📧 checp@umd.edu
 
-🌟 About the Lab
+---
 
-We are the Machine Intelligence Accelerated Materials Innovation (MIAMI) Laboratory at the University of Maryland, where we integrate machine learning, autonomous robotic experimentation, and materials science to fast-track sustainable and high-performance functional materials innovation. Our mission is to overcome traditional trial-and-error research by developing intelligent prediction and discovery frameworks. 
-checp9.wixsite.com
+### 🌟 About the Lab
 
-🔬 Our Research Focus
+We are the **Machine Intelligence Accelerated Materials Innovation (MIAMI) Laboratory** at the **University of Maryland**, dedicated to advancing materials science through machine learning-enabled modeling and autonomous experimentation. Our mission is to accelerate the discovery, optimization, and deployment of sustainable and high-performance functional materials. :contentReference[oaicite:0]{index=0}
 
-Our work spans several cutting-edge areas in materials and chemical engineering:
+---
 
-Predictive AI for Sustainable Biopolymer Nanocomposites
-Leveraging predictive and generative ML to design biodegradable materials and antimicrobial packaging to tackle pollution and food safety challenges. 
-checp9.wixsite.com
+### 🔬 Our Research Focus
 
-Robotics-Enabled Autonomous Experimentation
-Building robotic experimentation platforms that pair with ML models to efficiently explore complex materials spaces and optimize multi-property performance. 
-checp9.wixsite.com
+Our work spans several cutting-edge areas:
 
-Mechanically Driven Functional Materials Processing
-Developing patterning methods for stretchable electronics and soft robotics applications using multi-stage mechanical instabilities. 
-checp9.wixsite.com
+* **Machine Intelligence-Accelerated Discovery of Sustainable Biopolymer Nanocomposites**  
+  We integrate machine learning (ML)-enabled predictive and generative modeling with robotic automation to discover and optimize biodegradable nanocomposites with programmable properties, aiming to address challenges like plastic pollution and food safety. :contentReference[oaicite:1]{index=1}
 
-Nano-Confined Synthesis of Catalytic Nanomaterials
-Investigating spatial confinement effects to engineer metal-2D material heterostructured catalysts with enhanced performance. 
-checp9.wixsite.com
+* **Designing Robust ML Frameworks for Limited Data Environments**  
+  We develop ML frameworks tailored for scenarios with limited experimental data, using techniques such as active learning, transfer learning, and data augmentation to improve model performance and accelerate materials formulation. :contentReference[oaicite:2]{index=2}
 
+* **Mechanically Driven Patterning of Functional Materials**  
+  We create hierarchically structured surface architectures using multi-stage mechanical instabilities to enable applications in stretchable electronics, soft robotics, and deformable devices. :contentReference[oaicite:3]{index=3}
 
-👥 Our Team
+* **Nano-confined Synthesis of Catalytic Nanocrystals**  
+  We study how spatial confinement influences nanoparticle synthesis to build comprehensive libraries of metal-2D material heterostructured catalysts with enhanced activity and selectivity. :contentReference[oaicite:4]{index=4}
 
-PI: Dr. Po-Yen Chen — Assistant Professor, Chemical & Biomolecular Engineering, UMD. 
-checp9.wixsite.com
+---
 
-Postdocs / PhD Students:
+### 🛠 Tools & Technologies
 
-Yang Li — Postdoctoral Fellow 
-checp9.wixsite.com
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)  
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?logo=pytorch&logoColor=white)  
+![R](https://img.shields.io/badge/-R-276DC3?logo=r&logoColor=white)  
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
 
-Tsai-Chun (Peter) Chung — PhD Student 
-checp9.wixsite.com
+---
 
-Haochen Yang — PhD Student 
-checp9.wixsite.com
+### 👥 Our Team
 
-Snehi Shrestha — PhD Student 
-checp9.wixsite.com
+* **PI:** Dr. Po-Yen Chen — Assistant Professor, Chemical & Biomolecular Engineering, UMD. :contentReference[oaicite:5]{index=5}  
+* **Research Team:**  
+  * Yang Li — Postdoctoral Fellow  
+  * Tsai-Chun (Peter) Chung — PhD Student  
+  * Haochen Yang — PhD Student  
+  * Snehi Shrestha — PhD Student  
+  * Joshua M. Little — PhD Student  
+  * Tianle Chen — PhD Student  
+  * Tram Le — Master Student  
+  * Noah Justin Cauchi — Research Assistant & Intern  
 
-Joshua M. Little — PhD Student 
-checp9.wixsite.com
+---
 
-Tianle Chen — PhD Student 
-checp9.wixsite.com
-
-Tram Le — Master Student 
-checp9.wixsite.com
-
-Noah Justin Cauchi — Research Assistant & Intern 
-checp9.wixsite.com
-
-📌 Join Us
-
-We are actively recruiting undergraduate, master’s, and PhD researchers interested in AI-driven materials science. Collaborations, internships, and visiting opportunities are available — email checp@umd.edu
- with your CV and interests. 
-checp9.wixsite.com
-
-This profile is maintained by the MIAMI Lab Team.
+*This profile is maintained by the MIAMI Lab Team.*
